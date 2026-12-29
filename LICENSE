@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 mfala22ss
+Copyright (c) 2026 mfala22ss (please cite this work: see "How to cite" below)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,6 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+END OF TERMS AND CONDITIONS
+
 -------------------------------------------------------------------------------
 
 Scope of the licenses in this repository
@@ -34,5 +36,85 @@ Scope of the licenses in this repository
    changes were made. Full text: papers/LICENSE-CC-BY-4.0.txt or
    https://creativecommons.org/licenses/by/4.0/legalcode
 
-How to credit: see CITATION.cff.
+How to credit: see below, or CITATION.cff.
 
+------------------------------------------------------------------------
+HOW TO CITE THIS WORK
+------------------------------------------------------------------------
+
+Please cite mfala22ss if you use this work, or if its ideas, methods or
+findings inspired yours: in a paper, thesis, talk, post, website or
+software. Copy the form you need.
+
+This section is a request to credit the author. It is not part of the MIT
+License above and does not change its terms. The copyright notice at the
+top must be kept in every copy, as the license says.
+
+LaTeX (BibTeX): put this in your .bib file, then write \cite{mfala22ss2026primeendings}
+(needs \usepackage{url} or \usepackage{hyperref})
+
+  @misc{mfala22ss2026primeendings,
+    author       = {mfala22ss},
+    title        = {{Prime endings: the sieve on the residues prime to ten, with Lean proofs}},
+    year         = {2026},
+    month        = nov,
+    howpublished = {\url{https://github.com/mfala22ss/prime-endings}},
+    note         = {GitHub repository}
+  }
+
+LaTeX (biblatex)
+
+  @online{mfala22ss2026primeendings,
+    author       = {mfala22ss},
+    title        = {{Prime endings: the sieve on the residues prime to ten, with Lean proofs}},
+    date         = {2026-11-17},
+    organization = {GitHub},
+    url          = {https://github.com/mfala22ss/prime-endings}
+  }
+
+LaTeX without a .bib file
+
+  \bibitem{mfala22ss2026primeendings}
+  mfala22ss, \emph{Prime endings: the sieve on the residues prime to ten, with Lean proofs}. GitHub, 2026.
+  \url{https://github.com/mfala22ss/prime-endings}
+
+Plain text
+
+  mfala22ss (2026). Prime endings: the sieve on the residues prime to ten, with Lean proofs. https://github.com/mfala22ss/prime-endings
+
+APA (7th edition)
+
+  mfala22ss. (2026). Prime endings: the sieve on the residues prime to ten, with Lean proofs. GitHub. https://github.com/mfala22ss/prime-endings
+
+MLA (9th edition)
+
+  mfala22ss. Prime endings: the sieve on the residues prime to ten, with Lean proofs. GitHub, 17 Nov. 2026, github.com/mfala22ss/prime-endings.
+
+Chicago (author-date)
+
+  mfala22ss. 2026. "Prime endings: the sieve on the residues prime to ten, with Lean proofs." GitHub. November 17, 2026. https://github.com/mfala22ss/prime-endings.
+
+Harvard
+
+  mfala22ss (2026) Prime endings: the sieve on the residues prime to ten, with Lean proofs. GitHub. Available at: https://github.com/mfala22ss/prime-endings (Accessed: DAY MONTH YEAR).
+
+IEEE
+
+  mfala22ss, "Prime endings: the sieve on the residues prime to ten, with Lean proofs," GitHub, 2026. [Online]. Available: https://github.com/mfala22ss/prime-endings
+
+Vancouver
+
+  mfala22ss. Prime endings: the sieve on the residues prime to ten, with Lean proofs [Internet]. GitHub; 2026 [cited YEAR MONTH DAY]. Available from: https://github.com/mfala22ss/prime-endings
+
+RIS (EndNote, Zotero, Mendeley): save as a .ris file and import it
+
+  TY  - COMP
+  AU  - mfala22ss
+  TI  - Prime endings: the sieve on the residues prime to ten, with Lean proofs
+  PY  - 2026
+  DA  - 2026/11/17
+  PB  - GitHub
+  UR  - https://github.com/mfala22ss/prime-endings
+  ER  - 
+
+GitHub's "Cite this repository" button also gives APA and BibTeX.
